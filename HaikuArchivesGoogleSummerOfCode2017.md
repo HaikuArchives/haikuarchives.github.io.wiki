@@ -18,7 +18,7 @@
 
 ### Work on UltraDV
 
-### Work on OpenOffice port
+### Work on LibreOffice port
 
 ### Improve Qt port
 
